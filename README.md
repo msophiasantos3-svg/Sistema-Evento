@@ -1,4 +1,4 @@
-# Sistema-Evento
+# Gerenciador de Eventos
 # EventManager
 
 Sistema de cadastro e gerenciamento de eventos desenvolvido em Java, executado via terminal. A aplicação permite criar eventos, listar, participar e gerenciar inscrições de forma simples e organizada.
